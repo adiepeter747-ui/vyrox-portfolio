@@ -4,349 +4,228 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>VYROX Creative Studios</title>
+<meta name="theme-color" content="#080808">
 <meta name="description" content="VYROX Creative Studios. Make Your Brand Impossible to Ignore.">
-
+<title>VYROX Creative Studios</title>
 <style>
-:root {
-  --red: #ff202b;
-  --black: #080808;
-  --white: #f5f5f5;
-  --gray: #aaa;
-  --panel: #141414;
-}
-* { box-sizing: border-box; margin: 0; padding: 0; }
-html { scroll-behavior: smooth; }
-body {
-  background: var(--black);
-  color: var(--white);
-  font-family: Arial, sans-serif;
-  line-height: 1.6;
-}
-.container { width: 90%; max-width: 1150px; margin: auto; }
-header {
-  position: sticky;
-  top: 0;
-  z-index: 10;
-  background: #080808ee;
-  border-bottom: 1px solid #292929;
-}
-nav {
-  min-height: 75px;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-}
-.logo { font-size: 21px; font-weight: 900; letter-spacing: 2px; }
-.logo span, .red { color: var(--red); }
-nav a { color: white; text-decoration: none; margin-left: 22px; }
-nav a:hover { color: var(--red); }
-
-.hero {
-  min-height: 570px;
-  display: grid;
-  grid-template-columns: 1.2fr .8fr;
-  align-items: center;
-  gap: 40px;
-  padding: 75px 0;
-}
-.tag {
-  color: var(--red);
-  text-transform: uppercase;
-  letter-spacing: 3px;
-  font-size: 13px;
-  font-weight: bold;
-}
-h1 {
-  font-size: clamp(45px, 7vw, 85px);
-  line-height: 1;
-  margin: 22px 0;
-}
-.hero p { color: var(--gray); max-width: 550px; }
-.btn {
-  display: inline-block;
-  background: var(--red);
-  color: black;
-  text-decoration: none;
-  font-weight: bold;
-  padding: 13px 22px;
-  border-radius: 5px;
-  margin-top: 25px;
-}
-.btn:hover { background: white; }
-.hero-art {
-  border: 1px solid #333;
-  background: linear-gradient(145deg,#222,#090909);
-  border-radius: 18px;
-  padding: 45px;
-  text-align: center;
-}
-.hero-art strong {
-  display: block;
-  color: var(--red);
-  font-size: 130px;
-  line-height: 1;
-}
-.hero-art h2 { letter-spacing: 7px; font-size: 35px; }
-.hero-art p { letter-spacing: 4px; margin: 10px auto; }
-
-section { padding: 75px 0; }
-.section-title { font-size: 42px; margin-bottom: 12px; }
-.section-desc { color: var(--gray); margin-bottom: 35px; }
-
-.projects {
-  display: grid;
-  grid-template-columns: repeat(2,1fr);
-  gap: 22px;
-}
-.project {
-  background: var(--panel);
-  border: 1px solid #292929;
-  border-radius: 12px;
-  overflow: hidden;
-  transition: .25s;
-}
-.project:hover {
-  transform: translateY(-5px);
-  border-color: var(--red);
-}
-.project img {
-  width: 100%;
-  display: block;
-  aspect-ratio: 16/10;
-  object-fit: cover;
-  background: #222;
-}
-.project-info { padding: 20px; }
-.project-info small {
-  color: var(--red);
-  font-weight: bold;
-  text-transform: uppercase;
-}
-.project-info h3 { margin: 5px 0; font-size: 23px; }
-.project-info p { color: var(--gray); }
-
-.about {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 40px;
-}
-.about p { color: var(--gray); }
-.skills {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
-  margin-top: 20px;
-}
-.skills span {
-  padding: 9px 15px;
-  border: 1px solid #444;
-  border-radius: 30px;
-  font-size: 14px;
-}
-
-.contact {
-  background: #151515;
-  border: 1px solid #333;
-  border-radius: 15px;
-  padding: 45px;
-}
-.contact p { color: var(--gray); margin-top: 10px; }
-
-footer {
-  padding: 30px 0;
-  border-top: 1px solid #292929;
-  color: var(--gray);
-  font-size: 14px;
-  text-align: center;
-}
-
-@media(max-width:750px) {
-  .hero, .about { grid-template-columns: 1fr; }
-  .hero { padding: 65px 0; }
-  .projects { grid-template-columns: 1fr; }
-  .hero-art { max-width: 450px; }
-  nav a { margin-left: 10px; font-size: 13px; }
-  .section-title { font-size: 34px; }
+:root{--bg:#080808;--panel:#141414;--red:#ed2638;--white:#f7f7f7;--muted:#a5a5a5;--line:#292929}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--white);font-family:Arial,Helvetica,sans-serif;line-height:1.6}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1120px,90%);margin:auto}
+header{position:sticky;top:0;z-index:20;background:rgba(8,8,8,.97);border-bottom:1px solid var(--line);backdrop-filter:blur(12px)}
+.nav{min-height:82px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.logo{font-size:29px;font-weight:900;letter-spacing:2px;white-space:nowrap}
+.logo span,h1 span{color:var(--red)}
+.navlinks{display:flex;gap:clamp(16px,4vw,38px);color:#e8e8e8}
+.navlinks a:hover{color:var(--red)}
+.hero{min-height:570px;display:flex;align-items:center;padding:90px 0;background:radial-gradient(ellipse at 82% 35%,rgba(237,38,56,.16),transparent 35%),linear-gradient(135deg,#090909 45%,#151010)}
+.eyebrow{color:var(--red);text-transform:uppercase;letter-spacing:3px;font-size:13px;font-weight:800}
+h1{max-width:800px;margin:18px 0;font-size:clamp(44px,8vw,82px);line-height:.98;letter-spacing:-3px}
+.hero p{max-width:620px;color:#bcbcbc;font-size:clamp(17px,2.5vw,21px)}
+.actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:30px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 22px;border:1px solid var(--red);border-radius:8px;background:var(--red);color:white;font-weight:800;letter-spacing:.4px;transition:.2s}
+.btn:hover{transform:translateY(-2px);background:#c91c2c}
+.btn.secondary{background:transparent;color:white;border-color:#555}
+section{padding:82px 0}
+.section-head{margin-bottom:32px}
+.section-head h2{font-size:clamp(32px,5vw,48px);margin:8px 0}
+.section-head p{color:var(--muted);max-width:650px;margin:0}
+.projects{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.card{overflow:hidden;background:var(--panel);border:1px solid var(--line);border-radius:18px;transition:border-color .2s,transform .2s}
+.card:hover{border-color:var(--red);transform:translateY(-4px)}
+.card img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;background:#202020}
+.card-copy{padding:24px}
+.tag{color:var(--red);font-size:13px;font-weight:800;text-transform:uppercase;letter-spacing:1px}
+.card h3{font-size:26px;margin:10px 0 8px}
+.card p{color:var(--muted);margin:0;font-size:17px}
+.about-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:28px}
+.about-panel,.tools-panel{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:30px}
+.about-panel p,.tools-panel p{color:var(--muted)}
+.skills{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.skills span{padding:9px 13px;border:1px solid #383838;border-radius:999px;color:#eee;font-size:14px}
+.contact{text-align:center;background:linear-gradient(135deg,#17090b,#090909 65%);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.contact p{color:var(--muted);max-width:600px;margin:0 auto}
+.contact .actions{justify-content:center}
+footer{padding:26px 0;color:#858585;font-size:14px}
+footer .foot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media(max-width:700px){
+.nav{min-height:72px;flex-wrap:wrap;padding:14px 0}
+.logo{font-size:25px}
+.navlinks{width:100%;justify-content:space-between;gap:10px;font-size:14px}
+.hero{min-height:auto;padding:85px 0}
+h1{letter-spacing:-2px}
+section{padding:62px 0}
+.projects,.about-grid{grid-template-columns:1fr}
+.card-copy{padding:20px}
+.card h3{font-size:23px}
 }
 </style>
 </head>
-
 <body>
 
 <header>
-<div class="container">
-<nav>
-<div class="logo">VYROX<span>.</span></div>
-<div>
+<div class="wrap nav">
+<a class="logo" href="#home">VYROX<span>.</span></a>
+<nav class="navlinks" aria-label="Main navigation">
 <a href="#home">Home</a>
 <a href="#work">Work</a>
 <a href="#about">About</a>
 <a href="#contact">Contact</a>
-</div>
 </nav>
 </div>
 </header>
 
 <main>
-<div class="container">
-
 <section class="hero" id="home">
-<div>
-<div class="tag">Graphic Design · Motion Design · Branding</div>
-<h1>MAKE YOUR BRAND <span class="red">IMPOSSIBLE</span> TO IGNORE.</h1>
-<p>We transform creative ideas into powerful visuals. From brand identities to promotional designs, we create visuals that make an impression.</p>
-<a class="btn" href="#work">EXPLORE OUR WORK</a>
+<div class="wrap">
+<div class="eyebrow">VYROX Creative Studios</div>
+<h1>Make Your Brand <span>Impossible</span> to Ignore.</h1>
+<p>We create bold visual identities, eye-catching graphics and digital designs that help brands stand out.</p>
+<div class="actions">
+<a class="btn" href="https://wa.me/2348122758187?text=Hello%20VYROX%2C%20I%27m%20interested%20in%20your%20design%20services." target="_blank" rel="noopener noreferrer">START A PROJECT</a>
+<a class="btn secondary" href="#work">VIEW OUR WORK</a>
 </div>
-
-<div class="hero-art">
-<strong>V</strong>
-<h2>VYROX</h2>
-<p>CREATIVE STUDIOS</p>
 </div>
 </section>
 
 <section id="work">
-<div class="tag">Our portfolio</div>
-<h2 class="section-title">Selected Projects</h2>
-<p class="section-desc">A collection of creative concept designs and visual experiments.</p>
+<div class="wrap">
+<div class="section-head">
+<div class="eyebrow">Selected projects</div>
+<h2>Design that speaks.</h2>
+<p>A selection of creative concepts exploring branding, advertising, social media and digital visuals.</p>
+</div>
 
 <div class="projects">
 
-<article class="project">
-<img src="images/vyrox-logo.png" alt="VYROX logo concept">
-<div class="project-info">
-<small>Brand Identity</small>
+<article class="card">
+<img src="images/vyrox-logo.png" alt="VYROX studio identity design" loading="lazy">
+<div class="card-copy">
+<div class="tag">Brand identity</div>
 <h3>VYROX Studio Identity</h3>
-<p>A bold identity concept for a modern creative studio.</p>
+<p>A bold visual identity concept for a modern creative studio.</p>
 </div>
 </article>
 
-<article class="project">
-<img src="images/tech-flyer.png" alt="Technology event flyer">
-<div class="project-info">
-<small>Event Design</small>
+<article class="card">
+<img src="images/tech-flyer.png" alt="Tech Fest event flyer design" loading="lazy">
+<div class="card-copy">
+<div class="tag">Event design</div>
 <h3>Tech Fest 2.0</h3>
-<p>A futuristic technology event promotional concept.</p>
+<p>A high-energy event flyer concept built to grab attention.</p>
 </div>
 </article>
 
-<article class="project">
-<img src="images/earbuds.png" alt="Earbuds advertisement">
-<div class="project-info">
-<small>Product Advertising</small>
+<article class="card">
+<img src="images/earbuds.png" alt="Wireless earbuds product advertisement" loading="lazy">
+<div class="card-copy">
+<div class="tag">Product advertising</div>
 <h3>Wireless Earbuds</h3>
 <p>A modern product advertisement concept.</p>
 </div>
 </article>
 
-<article class="project">
-<img src="images/social-media.png" alt="Social media design">
-<div class="project-info">
-<small>Social Media</small>
+<article class="card">
+<img src="images/social-media.png" alt="Social media campaign design" loading="lazy">
+<div class="card-copy">
+<div class="tag">Social media</div>
 <h3>Dream Big Campaign</h3>
 <p>A motivational social media campaign concept.</p>
 </div>
 </article>
 
-<article class="project">
-<img src="images/motion.png" alt="Motion graphics design">
-<div class="project-info">
-<small>Motion Design</small>
+<article class="card">
+<img src="images/motion.png" alt="Motion graphics design" loading="lazy">
+<div class="card-copy">
+<div class="tag">Motion graphics</div>
 <h3>Motion Showcase</h3>
-<p>A visual concept for animated branding and typography.</p>
+<p>A visual concept exploring movement, rhythm and digital storytelling.</p>
 </div>
 </article>
 
-<article class="project">
-<img src="images/streetwear.png" alt="Streetwear advertisement">
-<div class="project-info">
-<small>Fashion Design</small>
+<article class="card">
+<img src="images/streetwear.png" alt="Streetwear collection design" loading="lazy">
+<div class="card-copy">
+<div class="tag">Fashion design</div>
 <h3>Streetwear Collection</h3>
-<p>A bold promotional concept for a fashion brand.</p>
+<p>A contemporary streetwear campaign concept.</p>
 </div>
 </article>
 
-<article class="project">
-<img src="images/nexora.png" alt="Nexora brand identity">
-<div class="project-info">
-<small>Brand Identity</small>
+<article class="card">
+<img src="images/nexora.png" alt="Nexora fictional technology brand design" loading="lazy">
+<div class="card-copy">
+<div class="tag">Branding</div>
 <h3>Nexora</h3>
-<p>A fictional technology brand identity concept.</p>
+<p>A futuristic identity concept for a fictional technology brand.</p>
 </div>
 </article>
 
-<article class="project">
-<img src="images/business.png" alt="Business promotional graphic">
-<div class="project-info">
-<small>Business Promotion</small>
+<article class="card">
+<img src="images/business.png" alt="Business growth promotional design" loading="lazy">
+<div class="card-copy">
+<div class="tag">Business promotion</div>
 <h3>Grow Your Business</h3>
-<p>A creative promotional design concept.</p>
+<p>A promotional design concept focused on business visibility.</p>
 </div>
 </article>
 
 </div>
 
-<p style="color:#888;margin-top:22px;font-size:13px">
+<p style="color:#858585;font-size:13px;margin-top:24px">
 All displayed projects are self-initiated concept samples, not commissioned client work.
 </p>
+</div>
 </section>
 
 <section id="about">
-<div class="about">
-<div>
-<div class="tag">Who we are</div>
-<h2 class="section-title">Creative Thinking.<br><span class="red">Powerful Design.</span></h2>
-<p>VYROX Creative Studios is a creative design brand focused on visual identity, graphic design, advertising and motion graphics. Our goal is to help ideas stand out through thoughtful design.</p>
+<div class="wrap">
+<div class="section-head">
+<div class="eyebrow">Who we are</div>
+<h2>Built to make an impact.</h2>
 </div>
 
-<div>
-<h2>Our Skills</h2>
+<div class="about-grid">
+<div class="about-panel">
+<h3>About VYROX</h3>
+<p>VYROX Creative Studios is a design-focused creative brand creating striking visuals for businesses, creators and projects. From promotional graphics to brand identity concepts, our goal is simple: make every design count.</p>
+<p>We believe good design should be clear, memorable and impossible to scroll past.</p>
+</div>
+
+<div class="tools-panel">
+<h3>What we create</h3>
+<p>Creative services and design skills</p>
 <div class="skills">
-<span>Graphic Design</span>
-<span>Logo Design</span>
 <span>Brand Identity</span>
-<span>Motion Graphics</span>
-<span>Social Media Design</span>
 <span>Flyer Design</span>
-<span>Video Editing</span>
-<span>Visual Storytelling</span>
+<span>Social Media Graphics</span>
+<span>Product Ads</span>
+<span>Motion Graphics</span>
+<span>Promotional Design</span>
 </div>
-
-<h2 style="margin-top:30px">Our Tools</h2>
-<div class="skills">
-<span>Canva</span>
-<span>Figma</span>
-<span>CapCut</span>
-<span>Alight Motion</span>
 </div>
 </div>
 </div>
 </section>
 
-<section id="contact">
-<div class="contact">
-<div class="tag">Let's work together</div>
-<h2 class="section-title">Have a project in mind?</h2>
-<p>Let's create something impossible to ignore.</p>
-
-<a class="btn"
-href="https://wa.me/2348122758187"
-target="_blank"
-rel="noopener noreferrer">
-CONTACT US ON WHATSAPP
-</a>
-
+<section class="contact" id="contact">
+<div class="wrap">
+<div class="eyebrow">Let's work together</div>
+<h2>Have a project in mind?</h2>
+<p>Tell us what you're building and let's create something that stands out.</p>
+<div class="actions">
+<a class="btn" href="https://wa.me/2348122758187?text=Hello%20VYROX%2C%20I%27d%20like%20to%20discuss%20a%20project." target="_blank" rel="noopener noreferrer">CONTACT US ON WHATSAPP</a>
+</div>
 </div>
 </section>
-
-</div>
 </main>
 
 <footer>
-<div class="container">
-<p>© 2026 VYROX Creative Studios</p>
-<p>Make Your Brand Impossible to Ignore.</p>
+<div class="wrap foot">
+<span>© 2026 VYROX Creative Studios</span>
+<span>Make Your Brand Impossible to Ignore.</span>
 </div>
 </footer>
 
